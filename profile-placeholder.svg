@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-labelledby="title desc">
+  <title id="title">Profile photo placeholder</title>
+  <desc id="desc">Abstract gradient portrait placeholder to replace with a professional profile photo.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#28244c"/>
+      <stop offset="1" stop-color="#142d43"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#a78bfa"/>
+      <stop offset="1" stop-color="#66d9d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="600" fill="url(#background)"/>
+  <circle cx="300" cy="254" r="118" fill="url(#glow)" opacity=".88"/>
+  <path d="M92 600c19-117 98-190 208-190s189 73 208 190" fill="url(#glow)" opacity=".66"/>
+  <circle cx="300" cy="254" r="147" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+  <text x="300" y="552" fill="#fff" fill-opacity=".72" font-family="Arial,sans-serif" font-size="18" letter-spacing="4" text-anchor="middle">YOUR PHOTO HERE</text>
+</svg>
